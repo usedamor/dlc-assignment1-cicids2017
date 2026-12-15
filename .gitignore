@@ -1,0 +1,7 @@
+.venv/
+MachineLearningCVE/
+outputs/
+*.csv
+*.zip
+__pycache__/
+.ipynb_checkpoints/
