@@ -10,7 +10,5 @@ Authors: Ramazan, Tomiris
 Put the eight CIC-IDS2017 MachineLearningCVE CSV files in `MachineLearningCVE/` (not stored in Git).
 Tables and figures are written to `outputs/`.
 
-I hope I will get a good mark for this assignment
-
-## AI aknowledgment
-Generative AI was used to train data. Further authors reviewed the results and wrote report. Dataset was previously selected by Tomiris for their diploma.
+## AI acknowledgement
+Generative AI (Claude) was used to help write and comment the notebook code, run the experiments, and check and correct the report, including its wording. The authors wrote the report and reviewed the code, all results and the final decisions. The dataset was previously selected by Tomiris for their diploma.
