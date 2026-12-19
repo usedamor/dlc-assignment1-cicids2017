@@ -11,3 +11,6 @@ Put the eight CIC-IDS2017 MachineLearningCVE CSV files in `MachineLearningCVE/` 
 Tables and figures are written to `outputs/`.
 
 I hope I will get a good mark for this assignment
+
+AI aknowledgment
+Generative AI was used to train data. Further authors reviewed the results and wrote report. Dataset was previously selected by Tomiris for their diploma.
