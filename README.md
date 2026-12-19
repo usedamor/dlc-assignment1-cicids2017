@@ -9,3 +9,5 @@ Authors: Ramazan, Tomiris
 
 Put the eight CIC-IDS2017 MachineLearningCVE CSV files in `MachineLearningCVE/` (not stored in Git).
 Tables and figures are written to `outputs/`.
+
+I hope I will get a good mark for this assignment
